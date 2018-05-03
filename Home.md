@@ -22,10 +22,14 @@
 
 ## REST API DOCUMENTATION
 
-
 <table>
 <tr><td>[[REST API DOCUMENTATION |REST API Documentation]]</td></tr>
 <tr><td>Reference documentation of REST services provided by the CORSSMINER platform.</td></tr>
+</table>
+
+<table>
+<tr><td>[[REST API GENERATION|REST API Genertation]]</td></tr>
+<tr><td>Tutorial about automatic generation of REST API CROSSMINER library using OpenAPI.</td></tr>
 </table>
 
 ## DEVELOPMENT GUIDELINES
