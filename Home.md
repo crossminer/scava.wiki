@@ -51,3 +51,14 @@
 <tr><td>The API Gateway allow to access to all CROSSMINER REST servicies using a centralised and securised common gateway.</td></tr>
 </table>
 
+<table>
+<tr><td>[[AUTHENTICATION COMPONENT | AUTHENTICATION Component]]</td></tr>
+<tr><td>The authentication server manages the authentication for all  services accessible behind the API Gateway.</td></tr>
+</table>
+
+<table>
+<tr><td>[[SCAVA ADMINISTRATION | SCAVA ADMINISTRATION]]</td></tr>
+<tr><td>The scava administration </td></tr>
+</table>
+
+
