@@ -127,9 +127,10 @@ zuul.routes.test2.path=/test2/**
 zuul.routes.test2.url=http://127.0.0.1:8083/test2
 ```
 ### Control access API
-The APIs provided by the CROSSMINER's components to control who can or cannot call a API with different permission levels. By default, there are three authorization levels which are predefined to get access to all the CROSSMINER's APIS, including:
-* “ROLE_ADMIN”.
-* “ROLE_PROJECT_MANAGER”.
+
+The CROSSMINER platform comes with public and private APIs to control the access to the REST API using different permission levels. By default, there are three authorization levels which are predefined to get access to all the CROSSMINER's APIS, including:
+* “ROLE_ADMIN”
+* “ROLE_PROJECT_MANAGER”
 * “ROLE_USER”
 
 By the way, The frontend SCAVA administration comes with a default “admin” who is mainly the admin user with all authorities access including “ROLE_ADMIN”, “ROLE_PROJECT_MANAGER” and “ROLE_USER” authorizations. His default password is “admin”.
