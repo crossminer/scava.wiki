@@ -17,8 +17,7 @@ JSON Web Token (JWT) is an open industry standard (RFC 7519) that defines a comp
 * Payload
 * Signature
 
-This solution uses a secure token that holds the information that we want to transmit and other information about our token, basically the user’s **login name** and **authorities**. As the token is signed with a secret key, it cannot be altered by a user.
-(Find more about JWT: https://jwt.io/).
+This solution uses a secure token that holds the information that we want to transmit and other information about our token, basically the user’s **login name** and **authorities** which are stored in the Payload part. As the token is signed with a secret key, it cannot be altered by anyone. Once the appropriate user logged in using the JWT mechanism, it's possible to decode the JWT Token in order to get all data related to him. (Find more about JWT: https://jwt.io/).
 
 ## User Management API
 The Authentication component provides web services for CRUD user account.
