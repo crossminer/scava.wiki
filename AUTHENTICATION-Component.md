@@ -6,7 +6,7 @@ The CROSSMINER Authentication service:
 The Authentication server is a component of The CROSSMINER platform which manages the authentication for all  services accessible behind the API Gateway.
 
 <table>
-<tr><td>[[Authenticate User|REST API : Register User]]</td><td>POST</td><td>/api/authentication</td></tr>
+<tr><td>[[Authenticate User|REST API : Authenticate User]]</td><td>POST</td><td>/api/authentication</td></tr>
 <tr><td colspan="3">Login a registered user.</td></tr>
 </table>
 <table>
