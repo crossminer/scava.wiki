@@ -126,7 +126,23 @@ zuul.routes.test1.url=http://127.0.0.1:8082/test1
 zuul.routes.test2.path=/test2/**
 zuul.routes.test2.url=http://127.0.0.1:8083/test2
 ```
+### Control access API
+The APIs provided by the CROSSMINER's components to control who can or cannot call a API with different permission levels. By default, there are three authorization levels which are predefined to get access to all the CROSSMINER's APIS, including:
+* “ROLE_ADMIN”.
+* “ROLE_PROJECT_MANAGER”.
+* “ROLE_USER”
 
+By the way, The frontend SCAVA administration comes with a default “admin” who is mainly the admin user with all authorities access including “ROLE_ADMIN”, “ROLE_PROJECT_MANAGER” and “ROLE_USER” authorizations. His default password is “admin”.
+
+```
+# Filtering private restApi
+scava.routes.config.adminAccessApi[0]=/api/users
+scava.routes.config.adminAccessApi[1]=/api/users/**
+scava.routes.config.projectManagerAccessApi[0]=/administration/projects/create
+scava.routes.config.projectManagerAccessApi[1]=/administration/projects/import
+scava.routes.config.userAccessApi[0]=/administration/projects
+scava.routes.config.userAccessApi[1]=/administration/projects/p/**
+```
 
 ## Packaging Form Sources
 Maven Packaging
