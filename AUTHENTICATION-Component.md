@@ -19,6 +19,15 @@ JSON Web Token (JWT) is an open industry standard (RFC 7519) that defines a comp
 
 This solution uses a secure token that holds the information that we want to transmit and other information about our token, basically the user’s **login name** and **authorities**. (Find more about JWT: https://jwt.io/).
 
+* Users have to login to the authentication service API using their credentials username and password.
+
+<a href="https://ibb.co/jifgKJ"><img src="https://preview.ibb.co/nf8qDd/Screenshot_from_2018_07_17_16_55_23.png" alt="Screenshot_from_2018_07_17_16_55_23" border="0"></a>
+
+* One, the user authenticate, he will get a JWT token in the HTTP Response Authorization Header.
+* The generated token will be used by injecting it inside the HTTP Request Authorization Header to get access to the different CROSSMINER's components behind the API Gateway.
+
+<a href="https://ibb.co/nKpVUJ"><img src="https://preview.ibb.co/kFN63d/Screenshot_from_2018_07_17_17_43_49.png" alt="Screenshot_from_2018_07_17_17_43_49" border="0"></a>
+
 ## User Management API
 The Authentication component provides web services for CRUD user account.
 
