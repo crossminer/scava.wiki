@@ -152,8 +152,8 @@ mvn -Pprod install
 ```
 
 ## API Gateway Execution
-1. complete an put the  "application.properties" configuration file in the rxrcution directory. 
-1. Executer the crossmeter-api-gateway-1.0.0.jar Jar.
+1. complete an put the "application.properties" configuration file in the execute directory. 
+1. Execute the crossmeter-api-gateway-1.0.0.jar Jar.
 ```shell
 java -jar scava-api-gateway-1.0.0.jar
 ```
