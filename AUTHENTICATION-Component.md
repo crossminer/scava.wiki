@@ -124,9 +124,9 @@ Maven Packaging
 mvn -Pprod install
 ```
 
-## API Gateway Execution
-1. complete an put the  "application.properties" configuration file in the rxrcution directory. 
-1. Executer the crossmeter-api-gateway-1.0.0.jar Jar.
+## Authentication Server Execution
+1. complete an put the "application.properties" configuration file in the execution directory. 
+1. Execute the scava-auth-service-1.0.0.jar Jar.
 ```shell
 java -jar scava-auth-service-1.0.0.jar
 ```
