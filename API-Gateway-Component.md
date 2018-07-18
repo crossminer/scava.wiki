@@ -45,8 +45,8 @@ The CROSSMINER Gateway can be configured by the intermediary of an external prop
 ### Server Configuration
 
 <table>
-<tr><td><b>id : </b>server.port</td><td><b>default :</b> 8080</td></tr>
-<tr><td colspan="3">Port of the CORSSMINER API server. Each REAST request sent to the gatway must be adressed to this port.</td></tr>
+<tr><td><b>id : </b>server.port</td><td><b>default :</b> 8086</td></tr>
+<tr><td colspan="3">Port of the CORSSMINER API server. Each REST request sent to the gateway must be addressed to this port.</td></tr>
 </table>
 
 
@@ -155,7 +155,7 @@ mvn -Pprod install
 1. complete an put the  "application.properties" configuration file in the rxrcution directory. 
 1. Executer the crossmeter-api-gateway-1.0.0.jar Jar.
 ```shell
-java -jar crossmeter-api-gateway-1.0.0.jar
+java -jar scava-api-gateway-1.0.0.jar
 ```
 ## Client Implementation
 
