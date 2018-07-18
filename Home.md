@@ -58,7 +58,7 @@
 
 <table>
 <tr><td>[[SCAVA ADMINISTRATION | SCAVA ADMINISTRATION]]</td></tr>
-<tr><td>The scava administration </td></tr>
+<tr><td>The SCAVA administration dashboard take care of managing CROSSMINER's services.</td></tr>
 </table>
 
 
