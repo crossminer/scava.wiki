@@ -28,7 +28,7 @@ Retrieve a Web Tokens from authentication service
 ```java
 private String getAuthToken(String login,String password) throws MalformedURLException, IOException, ProtocolException {
   // Authentication Service URI
-  URL url = new URL("http://localhost:8080/api/authentication");
+  URL url = new URL("http://localhost:8086/api/authentication");
 		
   // AUthentication Request
   HttpURLConnection connection = (HttpURLConnection) url.openConnection();
@@ -54,14 +54,14 @@ private String getAuthToken(String login,String password) throws MalformedURLExc
 
 **REST Service Call**
 ```
-curl -d '{"username":"admin", "password":"admin"}' -H "Content-Type: application/json" -X POST http://localhost:8080/api/authentication
+curl -d '{"username":"admin", "password":"admin"}' -H "Content-Type: application/json" -X POST http://localhost:8086/api/authentication
 ```
 ## Service Consumption
 To consume a REST service provided by the integrated platform, the client must include the Token in the header of his request.
 
  ```java
 // Service URL
-URL url = new URL("http://localhost:8080/backend/user");
+URL url = new URL("http://localhost:8086/api/users");
 HttpURLConnection connection = (HttpURLConnection) url.openConnection();
 connection.setRequestMethod("GET");
 
