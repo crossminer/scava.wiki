@@ -117,7 +117,7 @@ spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
 
 <table>
 <tr><td><b>id : </b>scava.administration.base-url</td><td><b>default :</b> http://localhost:4200</td></tr>
-<tr><td colspan="3">The SCAVA administration base URL to generate the URL account activation.</td></tr>
+<tr><td colspan="3">The SCAVA administration base URL to generate the activation account URL.</td></tr>
 </table>
 
 ## Packaging Form Sources
