@@ -60,3 +60,73 @@ The Authentication component provides web services for CRUD user account.
 <tr><td>[[Delete User|Delete User]]</td><td>DELETE</td><td>/api/users/{login}</td></tr>
 <tr><td colspan="3">Delete the "login" user.</td></tr>
 </table>
+
+## Authentication Server Configuration
+
+The Authentication server parametrize inside an external property file (application.properties) placed in the same execution directory of the Authentication component.
+
+### Server Configuration
+
+<table>
+<tr><td><b>id : </b>server.port</td><td><b>default :</b> 8085</td></tr>
+<tr><td colspan="3">Port of the Authentication API server. Each REST request sent to the gateway must be adressed to this port.</td></tr>
+</table>
+
+### JWT Security Configuration
+
+<table>
+<tr><td><b>id : </b>apigateway.security.jwt.secret</td><td><b>default :</b> NA</td></tr>
+<tr><td colspan="3">Private key pair which allow to sign jwt tokens using RSA.</td></tr>
+</table>
+
+### Default ADMIN configuration
+
+Property| Description | Default Value
+-------| --------|-----
+scava.administration.username|The administrator username|admin
+scava.administration.password|The administrator password|admin
+scava.administration.admin-role|The admin role|ADMIN
+scava.administration.project-manager-role|The project manager role|PROJECT_MANAGER
+scava.administration.project-user-role|The user role|USER
+
+### Mongodb Database Configuration
+
+Property| Description | Default Value
+-------| --------|-----
+spring.data.mongodb.uri|Url of the MongoDB database server|mongodb://localhost:27017
+spring.data.mongodb.database|Name of the MongoDB database|scava
+
+### Mail Server configuration
+In order to register new users, you have to configure a mail server.
+
+Property| Description | Default Value
+-------| --------|-----
+spring.mail.host|Url of the mail service|smtp.gmail.com
+spring.mail.port|Port of the mail service|587
+spring.mail.username|Login of the mail account|
+spring.mail.password|Password of the mail account|
+spring.mail.protocol|mail protocole|smtp
+spring.mail.tls|-|true
+spring.mail.properties.mail.smtp.auth|-|true
+spring.mail.properties.mail.smtp.starttls.enable|-|true
+spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
+
+### Administration Dashboard Setting
+
+<table>
+<tr><td><b>id : </b>scava.administration.base-url</td><td><b>default :</b> http://localhost:4200</td></tr>
+<tr><td colspan="3">The SCAVA administration base URL to generate the URL account activation.</td></tr>
+</table>
+
+## Packaging Form Sources
+Maven Packaging
+```shell
+mvn -Pprod install
+```
+
+## API Gateway Execution
+1. complete an put the  "application.properties" configuration file in the rxrcution directory. 
+1. Executer the crossmeter-api-gateway-1.0.0.jar Jar.
+```shell
+java -jar scava-auth-service-1.0.0.jar
+```
