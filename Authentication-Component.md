@@ -19,6 +19,8 @@ JSON Web Token (JWT) is an open industry standard (RFC 7519) that defines a comp
 
 This solution uses a secure token that holds the information that we want to transmit and other information about our token, basically the user’s **login name** and **authorities**. (Find more about JWT: https://jwt.io/).
 
+### JWT Authentication Implementation
+
 * Users have to login to the authentication service API using their credentials username and password.
 ````
 curl -i -X POST -H "Content-Type:application/json" http://localhost:8086/api/authentication -d '{"username":"admin", "password": "admin"}'
