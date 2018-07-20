@@ -25,7 +25,7 @@ This solution uses a secure token that holds the information that we want to tra
 ````
 curl -i -X POST -H "Content-Type:application/json" http://localhost:8086/api/authentication -d '{"username":"admin", "password": "admin"}'
 ````
-* One, the user authenticate, he will get a JWT token in the HTTP Response Authorization Header.
+* Once, the user authenticate, he will get a JWT token in the HTTP Response Authorization Header.
 
 <a href="https://ibb.co/jifgKJ"><img src="https://preview.ibb.co/nf8qDd/Screenshot_from_2018_07_17_16_55_23.png" alt="Screenshot_from_2018_07_17_16_55_23" border="0"></a>
 
