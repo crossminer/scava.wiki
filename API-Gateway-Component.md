@@ -104,7 +104,7 @@ The CROSSMINER Gateway can be configured by the intermediary of an external prop
 
 ```
 #API Gateway Port
-server.port=8080
+server.port=8086
 
 # JWT Configuration
 apigateway.security.jwt.secret=otherpeopledontknowit
