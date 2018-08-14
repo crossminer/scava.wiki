@@ -120,7 +120,7 @@ spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
 <tr><td colspan="3">The SCAVA administration base URL to generate the activation account URL.</td></tr>
 </table>
 
-## Packaging Form Sources
+## Packaging From Sources
 Maven Packaging
 ```shell
 mvn -Pprod install
