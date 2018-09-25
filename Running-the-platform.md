@@ -52,12 +52,14 @@ Open `org.ossmeter.platform.osgi/ossmeterfromfeature.product`
 If you are developing code for the OSSMETER platform, be sure to check out the [[Developer Guidelines|developer-guidelines]].
 
 ## Run the api-gateway
-Right click on `scava-api-gateway/src/main/java/org.eclipse.scava.apigateway/ApiGatewayApplication.java`
-  * Click on Run As -> Java Application
+  * Right click on 
+`scava-api-gateway/src/main/java/org.eclipse.scava.apigateway/ApiGatewayApplication.java`
+  * Then click on Run As -> Java Application
 
 ## Run the authentication service
-Right click on `scava-auth-service/src/main/java/org.eclipse.scava.authservice/AuthServiceApplication.java`
-  * Click on Run As -> Java Application
+  * Right click on 
+`scava-auth-service/src/main/java/org.eclipse.scava.authservice/AuthServiceApplication.java`
+  * Then click on Run As -> Java Application
 
 ## Run the administration dashboard
 Scava Administration is a single page web application based on Angular 6 Framework. To get started with Angular, it's better to install Angular CLI tool to make application development more quicker and easier (Find more here: https://angular.io/guide/quickstart).
