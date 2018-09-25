@@ -137,12 +137,18 @@ By the way, The frontend SCAVA administration comes with a default “admin” w
 
 ```
 # Filtering private restApi
+
 scava.routes.config.adminAccessApi[0]=/api/users
-scava.routes.config.adminAccessApi[1]=/api/users/**
+scava.routes.config.adminAccessApi[1]=/api/user/**
+
 scava.routes.config.projectManagerAccessApi[0]=/administration/projects/create
 scava.routes.config.projectManagerAccessApi[1]=/administration/projects/import
+scava.routes.config.projectManagerAccessApi[2]=/administration/analysis/**
+
 scava.routes.config.userAccessApi[0]=/administration/projects
 scava.routes.config.userAccessApi[1]=/administration/projects/p/**
+scava.routes.config.userAccessApi[2]=/api/users/**
+scava.routes.config.userAccessApi[3]=/api/account
 ```
 
 ## Packaging Form Sources
