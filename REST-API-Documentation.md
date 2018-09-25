@@ -61,7 +61,7 @@ Analyse projects registered on the platform.
 
 <table>
 <tr><td>[[Delete Analysis Task|REST API : Delete Analysis Task]]</td><td>DELETE</td> <td> /administration/task/delete/{analysisTaskId}</td></tr>
-<tr><td colspan="3">Reset an analysis task.</td></tr>
+<tr><td colspan="3">Delete an analysis task.</td></tr>
 </table>
 
 <table>
@@ -75,11 +75,6 @@ Analyse projects registered on the platform.
 </table>
 
 <table>
-<tr><td>[[Analysis Tasks List By Project|REST API : List Analysis Task By Project]]</td><td>GET</td> <td> /analysis/tasks/status/project/{projectid}</td></tr>
-<tr><td colspan="3">Retrieve a list of analysis tasks by project.</td></tr>
-</table>
-
-<table>
 <tr><td>[[Analysis Tasks List By Project|REST API : Analysis Tasks List By Project]]</td><td>GET</td> <td> /analysis/tasks/project/{projectid}</td></tr>
 <tr><td colspan="3">Retrieve a list of analysis tasks by project.</td></tr>
 </table>
@@ -90,8 +85,13 @@ Analyse projects registered on the platform.
 </table>
 
 <table>
-<tr><td>[[Analysis Tasks Status By Project|REST API : Analysis Tasks Status By Project]]</td><td>GET</td> <td> /analysis/tasks/status/project/{projectid}</td></tr>
-<tr><td colspan="3">Retrieve a gloabl status of the analysis tasks by project.</td></tr>
+<tr><td>[[Workers List|REST API : Workers List]]</td><td>GET</td> <td> /analysis/workers</td></tr>
+<tr><td colspan="3">Retrieve a list of workers.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Metric Providers List|REST API : Metric Providers List]]</td><td>GET</td> <td> /analysis/metricproviders</td></tr>
+<tr><td colspan="3">Retrieve a list of Metric Providers.</td></tr>
 </table>
 
 <table>
@@ -106,7 +106,7 @@ Analyse projects registered on the platform.
 
 <table>
 <tr><td>[[Push Analysis Task On Worker|REST API : Push Analysis Task On Worker]]</td><td>DELETE</td> <td> /analysis/task/pushOnWorker/{analysisTaskId}/w/{workerId}</td></tr>
-<tr><td colspan="3">Force execution of an analysis task by a worker.</td></tr>
+<tr><td colspan="3">Force the execution of an analysis task by a worker.</td></tr>
 </table>
 
 ## Metrics Provider API
