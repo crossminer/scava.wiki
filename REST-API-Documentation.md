@@ -21,8 +21,6 @@ Manage registration of projects analysed by the platform.
 <tr><td colspan="3">Retrieve the metadata of a specific project.</td></tr>
 </table>
 
-
-
 <table>
 <tr><td>[[Import Project|REST API : Import Project]]</td><td>POST</td> <td> /administration/projects/import</td></tr>
 <tr><td colspan="3">Import a new project to be analyzed by the platform. Take as input the URL of the repository of the project to import.</td></tr>
@@ -33,13 +31,86 @@ Manage registration of projects analysed by the platform.
 <tr><td colspan="3">Register a new project to be analyzed by the platform. Take as input the definition of project to analyse.</td></tr>
 </table>
 
+### Project Analysis
+Analyse projects registered on the platform.
 
+<table>
+<tr><td>[[Create Analysis Task|REST API : Create Analysis Task]]</td><td>POST</td> <td> /administration/task/create</td></tr>
+<tr><td colspan="3">Create a new analysis task.</td></tr>
+</table>
 
-#### User Management
+<table>
+<tr><td>[[Update Analysis Task|REST API : Update Analysis Task]]</td><td>PUT</td> <td> /administration/task/update</td></tr>
+<tr><td colspan="3">Update an analysis task.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Start Analysis Task|REST API : Start Analysis Task]]</td><td>POST</td> <td> /administration/task/start</td></tr>
+<tr><td colspan="3">Start an analysis task.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Stop Analysis Task|REST API : Stop Analysis Task]]</td><td>POST</td> <td> /administration/task/stop</td></tr>
+<tr><td colspan="3">Stop an analysis task.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Reset Analysis Task|REST API : Reset Analysis Task]]</td><td>POST</td> <td> /administration/task/reset</td></tr>
+<tr><td colspan="3">Reset an analysis task.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Delete Analysis Task|REST API : Delete Analysis Task]]</td><td>DELETE</td> <td> /administration/task/delete/{analysisTaskId}</td></tr>
+<tr><td colspan="3">Reset an analysis task.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Analysis Tasks List|REST API : Analysis Tasks List]]</td><td>GET</td> <td> /analysis/tasks</td></tr>
+<tr><td colspan="3">Retrieve a list of analysis tasks.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Analysis Task|REST API : Analysis Task]]</td><td>GET</td> <td>/analysis/tasks/{analysistaskid}</td></tr>
+<tr><td colspan="3">Retrieve an analysis task by Id.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Analysis Tasks List By Project|REST API : List Analysis Task By Project]]</td><td>GET</td> <td> /analysis/tasks/status/project/{projectid}</td></tr>
+<tr><td colspan="3">Retrieve a list of analysis tasks by project.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Analysis Tasks List By Project|REST API : Analysis Tasks List By Project]]</td><td>GET</td> <td> /analysis/tasks/project/{projectid}</td></tr>
+<tr><td colspan="3">Retrieve a list of analysis tasks by project.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Analysis Tasks Status By Project|REST API : Analysis Tasks Status By Project]]</td><td>GET</td> <td> /analysis/tasks/status/project/{projectid}</td></tr>
+<tr><td colspan="3">Retrieve a gloabl status of the analysis tasks by project.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Analysis Tasks Status By Project|REST API : Analysis Tasks Status By Project]]</td><td>GET</td> <td> /analysis/tasks/status/project/{projectid}</td></tr>
+<tr><td colspan="3">Retrieve a gloabl status of the analysis tasks by project.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Promote Analysis Task|REST API : Promote Analysis Task]]</td><td>DELETE</td> <td> /analysis/task/promote/{analysisTaskId}</td></tr>
+<tr><td colspan="3">Push up an analysis task in Workers Queue.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Demote Analysis Task|REST API : Demote Analysis Task]]</td><td>DELETE</td> <td> /analysis/task/demote/{analysisTaskId}</td></tr>
+<tr><td colspan="3">Push down an analysis task in Workers Queue.</td></tr>
+</table>
+
+<table>
+<tr><td>[[Push Analysis Task On Worker|REST API : Push Analysis Task On Worker]]</td><td>DELETE</td> <td> /analysis/task/pushOnWorker/{analysisTaskId}/w/{workerId}</td></tr>
+<tr><td colspan="3">Force execution of an analysis task by a worker.</td></tr>
+</table>
 
 ## Metrics Provider API
 Access to Mertics collected  by the Metrics Provider component.
-
 
 <table>
 <tr><td>[[List of Metrics|REST API : List of Metrics]]</td><td>GET</td> <td> /metricprovider/metrics</td></tr>
