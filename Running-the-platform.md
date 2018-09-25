@@ -45,17 +45,24 @@ Open `org.ossmeter.platform.osgi/ossmeterfromfeature.product`
   * If things do not validate, there's something wrong -- get in touch :) Problems related to `org.eclipse.e4.core.di` aren't critical.
   * Then, click the `Export an Eclipse product` on the left of the `Validate...` button. Uncheck the `Generate p2 repository` checkbox, select a destination directory and validate. After a while, the OSSMETER platform will be generated in the selected directory.
   * The platform can then be run using the generated `eclipse` binary; it accepts the following arguments:
-    * `-master`: Spawns a thread in charge of scheduling projects to slaves
-    * `-slave`: Spawns a thread that registers with the master and analyses allocated projects
     * `-apiServer`: Starts up the client API on localhost:8182
+    * `-worker ${id-worker}`: Spawns a thread that analyses registered projects
   * To get a full platform running, first launch a master thread, then a slave, and finally the API server.
 
 If you are developing code for the OSSMETER platform, be sure to check out the [[Developer Guidelines|developer-guidelines]].
 
-## Run the dashboard
-The following instructions show how to compile and run the dashboard web app:
+## Run the api-gateway
+Right click on `scava-api-gateway/src/main/java/org.eclipse.scava.apigateway/ApiGatewayApplication.java`
+  * Click on Run As -> Java Application
 
-  * Enter the `web/org-ossmeter-webapp/` directory within the OSSMETER repository.
-  * Compile and package the web app using [sbt](http://www.scala-sbt.org/): `sbt package`.
-  * Run the web app on port 9000 using sbt: `sbt start`
-  * Navigate to `http://localhost:9000/`
+## Run the authentication service
+Right click on `scava-auth-service/src/main/java/org.eclipse.scava.authservice/AuthServiceApplication.java`
+  * Click on Run As -> Java Application
+
+## Run the administration dashboard
+Scava Administration is a single page web application based on Angular 6 Framework. To get started with Angular, it's better to install Angular CLI tool to make application development more quicker and easier (Find more here: https://angular.io/guide/quickstart).
+
+The following instructions show how to run the dashboard web app:
+  * Enter the `administration/scava-administration/` directory within the scava repository.
+  * Run the web app on port 4200 using angular-cli: `ng serve`
+  * Navigate to `http://localhost:4200/`
