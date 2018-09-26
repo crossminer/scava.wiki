@@ -20,24 +20,24 @@ Get the latest version of the code, and checkout the `dev` branch (please don't 
 
 If you are using __Linux / OS X__:
 ````Shell
-git clone https://github.com/ossmeter/ossmeter.git ossmeter
-cd ossmeter
+git clone https://github.com/crossminer/scava.git scava
+cd scava
 git checkout dev
 ````
 
 If you are using __Windows__ you need to do things differently due to Windows' long file name limit. In the Git shell:
 ````Shell
-mkdir ossmeter
-cd ossmeter
+mkdir scava
+cd scava
 git init
 git config core.longpaths true
-git add remote origin https://github.com/ossmeter/ossmeter.git
+git add remote origin https://github.com/crossminer/scava.git 
 git fetch
 git checkout dev
 ````
 
 ## Setup Eclipse
-Open Eclipse and import all projects from the top level directory of the OSSMETER code (`File -> Import -> Existing projects into workspace`), and wait for all the projects to compile without errors.
+Open Eclipse and import all projects from the top level directory of the CROSSMINER code (`File -> Import -> Existing projects into workspace`), and wait for all the projects to compile without errors.
 
 ## Validate and Run the Platform
 Open `org.ossmeter.platform.osgi/ossmeterfromfeature.product`
@@ -49,7 +49,7 @@ Open `org.ossmeter.platform.osgi/ossmeterfromfeature.product`
     * `-worker ${id-worker}`: Spawns a thread that analyses registered projects
   * To get a full platform running, first launch a master thread, then a slave, and finally the API server.
 
-If you are developing code for the OSSMETER platform, be sure to check out the [[Developer Guidelines|developer-guidelines]].
+If you are developing code for the CROSSMINER platform, be sure to check out the [[Developer Guidelines|developer-guidelines]].
 
 ## Run the api-gateway
   * Right click on 
