@@ -70,7 +70,7 @@ Analyse projects registered on the platform.
 </table>
 
 <table>
-<tr><td>[[Analysis Task|REST API : Analysis Task]]</td><td>GET</td> <td>/analysis/tasks/{analysistaskid}</td></tr>
+<tr><td>[[Analysis Task|REST API : Analysis Task]]</td><td>GET</td> <td>/analysis/task/{analysistaskid}</td></tr>
 <tr><td colspan="3">Retrieve an analysis task by Id.</td></tr>
 </table>
 
