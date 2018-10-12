@@ -3,6 +3,34 @@ The Administration API provides services related to platform administration, use
 
 > Base URL : **"/administration/"**
 
+### User Management API
+The Authentication component provides web services for CRUD user account.
+
+<table>
+<tr><td>[[Register User|REST API : Register User]]</td><td>POST</td><td>/api/register</td></tr>
+<tr><td colspan="3">Register new user.</td></tr>
+</table>
+<table>
+<tr><td>[[Activate User|Activate User]]</td><td>GET</td><td>/api/activate</td></tr>
+<tr><td colspan="3">Activate the registered user.</td></tr>
+</table>
+<table>
+<tr><td>[[Update User|Update User]]</td><td>PUT</td><td>/api/users</td></tr>
+<tr><td colspan="3">Update an existing user.</td></tr>
+</table>
+<table>
+<tr><td>[[Retrieve Users|Retrieve Users]]</td><td>GET</td><td>/api/users</td></tr>
+<tr><td colspan="3">Get all registered users.</td></tr>
+</table>
+<table>
+<tr><td>[[Retrieve Login User|Retrieve Login User]]</td><td>GET</td><td>/api/users/{login}</td></tr>
+<tr><td colspan="3">Get the "login" user.</td></tr>
+</table>
+<table>
+<tr><td>[[Delete User|Delete User]]</td><td>DELETE</td><td>/api/users/{login}</td></tr>
+<tr><td colspan="3">Delete the "login" user.</td></tr>
+</table>
+
 ### Project Management
 Manage registration of projects analysed by the platform.
 
