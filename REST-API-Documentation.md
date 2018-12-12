@@ -1,5 +1,62 @@
-## Project Administration API
-The Administration API provides services related to platform administration, user management  and registration of projects to  be analyse by the platform.
+## Authentication Service APIs
+The Authentication Service APIs provides the user management and Token authorities APIs.
+
+> Base URL : **"/api/"**
+### User Management API
+The Authentication component provides web services for CRUD user account.
+
+<table>
+<tr><td>[[Register User|REST API : Register User]]</td><td>POST</td><td>/api/register</td></tr>
+<tr><td colspan="3">Register new user.</td></tr>
+</table>
+<table>
+<tr><td>[[Activate User|Activate User]]</td><td>GET</td><td>/api/activate</td></tr>
+<tr><td colspan="3">Activate the registered user.</td></tr>
+</table>
+<table>
+<tr><td>[[Update User|Update User]]</td><td>PUT</td><td>/api/users</td></tr>
+<tr><td colspan="3">Update an existing user.</td></tr>
+</table>
+<table>
+<tr><td>[[Retrieve Users|Retrieve Users]]</td><td>GET</td><td>/api/users</td></tr>
+<tr><td colspan="3">Get all registered users.</td></tr>
+</table>
+<table>
+<tr><td>[[Retrieve Login User|Retrieve Login User]]</td><td>GET</td><td>/api/users/{login}</td></tr>
+<tr><td colspan="3">Get the "login" user.</td></tr>
+</table>
+<table>
+<tr><td>[[Delete User|Delete User]]</td><td>DELETE</td><td>/api/users/{login}</td></tr>
+<tr><td colspan="3">Delete the "login" user.</td></tr>
+</table>
+
+### Token Authorities APIs
+The Authentication component provides also Rest APIs to manage Token-Authorities used in the context of the Eclipse IDE Plugin.
+
+<table>
+<tr><td>[[Generate Token Authorities|REST API : Generate Token Authorities]]</td><td>POST</td><td>/api/token-authorities/generate-token</td></tr>
+<tr><td colspan="3">Generate new token authorities.</td></tr>
+</table>
+<table>
+<tr><td>[[Retrieve Token Authorities|REST API : Retrieve Token Authorities]]</td><td>GET</td><td>/api/token-authorities</td></tr>
+<tr><td colspan="3">Retrieve all the registered tokens.</td></tr>
+</table>
+<table>
+<tr><td>[[Retrieve Specific Token Authorities|REST API : Retrieve Specific Token Authorities]]</td><td>GET</td><td>/api/token-authorities/{label}</td></tr>
+<tr><td colspan="3">Retrieve specific token authorities.</td></tr>
+</table>
+<table>
+<tr><td>[[Delete Token Authorities|REST API : Delete Token Authorities]]</td><td>DELETE</td><td>/api/token-authorities/{label}</td></tr>
+<tr><td colspan="3">Delete token authorities.</td></tr>
+</table>
+<table>
+<tr><td>[[Check Token Authorities Validity|REST API : Check Token Authorities Validity]]</td><td>GET</td><td>/api/token-authorities/{check-token}</td></tr>
+<tr><td colspan="3">Check if token authorities is valid.</td></tr>
+</table>
+<table>
+
+## Project Administration APIs
+The Administration APIs provides services related to platform administration and registration of projects to  be analyse by the platform.
 
 > Base URL : **"/administration/"**
 
