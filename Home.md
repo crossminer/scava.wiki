@@ -1,7 +1,7 @@
 
-**The wiki pages are outdated. They will be removed soon. 
+**The wiki pages are outdated. They will be removed soon.** 
 
-Please refer to the official documentation (under development) at [https://scava-docs.readthedocs.io/en/latest/](https://scava-docs.readthedocs.io/en/latest/)** 
+**Please refer to the official documentation (under development) at [https://scava-docs.readthedocs.io/en/latest/](https://scava-docs.readthedocs.io/en/latest/)** 
 
 ## PLATFORM INSTALLATION
 
